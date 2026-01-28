@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "intake-tracker",
+    "name": "intake tracker",
     "slug": "intake-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,6 +12,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.shrija.intaketracker",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +44,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "96848942-6d0f-4b6b-be0f-b71a661a554a"
+      }
     }
   }
 }
